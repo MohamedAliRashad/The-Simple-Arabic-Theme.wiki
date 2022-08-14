@@ -1,4 +1,4 @@
-# Welcome to ثيمة البسطاء wiki :laughing:
+# Welcome to ثيمة البسطاء wiki
 Here, I add what I am not able to write on the README .... **Enjoy**.
 
 ## What happened so far ...
