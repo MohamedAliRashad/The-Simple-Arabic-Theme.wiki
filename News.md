@@ -1,3 +1,0 @@
-# What happened so far ...
-- :lemon: **Muharram 2, 1444** - Added Like and Dislike functionality for posts
-- :lemon: **Zul Qi'dah 27, 1443** -  you can watch an Arabic process tutorial from [YouTube](https://www.youtube.com/watch?v=fAVbuk-5PCI) button above.
